@@ -1,0 +1,76 @@
+Algoritmo GestionReservaTurno
+
+    // 1. Declaración e Inicialización de Variables
+    Definir nombreCliente, servicioSeleccionado, fechaTurno, horaTurno, codigoCupon Como Texto
+    Definir precioBase, descuento, precioFinal, cupoDisponible, cantidadSalas, cantidadPersonas, duracionMinutos Como Numero
+    Definir esClienteVIP, turnoConfirmado Como Booleano
+
+    cupoDisponible <- 1 // Disponibilidad de ejemplo para la agenda
+    esClienteVIP <- Falso
+    turnoConfirmado <- Falso
+
+    // 2. Captura de Datos de Entrada
+    Escribir "=== PLATAFORMA DE RESERVA DE TURNOS ==="
+    Escribir "Ingrese su nombre y apellido:"
+    Leer nombreCliente
+
+    Escribir "Ingrese el servicio deseado:"
+    Leer servicioSeleccionado
+
+    Escribir "Ingrese la fecha deseada (YYYY-MM-DD):"
+    Leer fechaTurno
+
+    Escribir "Ingrese la hora deseada (HH:MM):"
+    Leer horaTurno
+
+    Escribir "Ingrese código de cupón (o presione Enter para omitir):"
+    Leer codigoCupon
+
+    Escribir "Ingrese la cantidad de personas que participarán (entre 1 y 10)"
+
+
+    // 3. Validación de Disponibilidad en Agenda
+    Si cupoDisponible > 0 Entonces
+        
+        Escribir "Verificando disponibilidad... ¡Cupo disponible!"
+
+        Si (servicioSeleccionado == "Festejo de cumpleaños") Entonces
+            precioBase <- 100000 - precioBase - precioBase * 0.05 * cantidadPersonas
+            duracionMinutos <- 150
+        Sino
+            Escribir "Ingrese la cantidad de salas que quiere reservar (1 a 3)"
+            Leer cantidadSalas
+            precioBase <- 30000 * cantidadSalas
+            precioBase <- precioBase - precioBase * 0.05 * cantidadPersonas
+        FinSi
+
+
+        Si (codigoCupon == "CODESCAP67") O (esClienteVIP == Verdadero) Entonces
+            precioFinal = precioBase* 0.80
+            Escribir "¡Se ha aplicado un 20% de descuento a tu reserva!"
+        Sino
+            Escribir "finalizando sin descuento"
+        FinSi
+
+        turnoConfirmado <- Verdadero
+
+        // 5. Confirmación y Registro de Salida
+        Escribir "=========================================="
+        Escribir "¡RESERVA CONFIRMADA CON ÉXITO!"
+        Escribir "Cliente: ", nombreCliente
+        Escribir "Servicio: ", servicioSeleccionado
+        Escribir "Fecha y Hora: ", fechaTurno, " a las ", horaTurno, " hs."
+        Escribir "Monto Final a Pagar: $", precioFinal
+        Escribir "=========================================="
+
+    Sino
+        
+        // Rechazo por falta de cupo
+        Escribir "=========================================="
+        Escribir "LO SENTIMOS: No hay disponibilidad para la fecha ", fechaTurno, " a las ", horaTurno, " hs."
+        Escribir "Por favor, intente seleccionar otro horario."
+        Escribir "=========================================="
+
+    FinSi
+
+FinAlgoritmo
