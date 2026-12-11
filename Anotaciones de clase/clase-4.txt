@@ -1,0 +1,353 @@
+Modelos mentales:
+
+- Son supuestos profundamente arraigados, generalizaciones, ilustraciones, imágenes ó historias que influyen en cómo entendemos.
+
+También actúan siempre dentro de esquemas pre-establecidos, esto nos da seguridad en lo que pensamos pero hay que considerar que esto no viene de una realidad objetiva pero "nuestra" realidad"
+
+"Solo un demente se deja guiar por la certeza".
+
+
+Sw lo 	uw hBLn wn gwnweal es que cada uno viene de un entorno que lo forjó como persona, formando su modelo mental. Yo veo algo y lo voy a ver según mi modelo mental, según otro puede verlo de otra forma según su modelo mental, como cada persona en este mundo.
+
+
+
+Modalidad:
+Nos metemos a zoom y nos dividimos en salas, cada día se asigna a alguien que guarde registro de lo que va surgiendo en la plataforma. 
+
+Onboarding:
+- Cómo usar la plataforma y entender las herramientas.
+
+- pantalla principal, acá se puede acceder a las diferentes secciones disponibles y continuar mi recorrido.
+
+- La plataforma es un espacio de aprendizaje, desde acá voy a poder acceder a cursos, avanzar en las lecciones y usar los diferentes materiales de estudio.
+
+Cursos -> Módulos -> Lecciones -> puede incluir textos, imágenes, videos, materiales de apoyo, ejemplos, ejercicios o evaluaciones.
+
+tip: Avanzar de forma ordenada.
+
+Actividades y evaluaciones, están incluidas en las lecciones.
+
+Algunas actividades pueden tener una devolución.
+
+El asistente de IA está de apoyo a lo largo de las lecciones, se usa para resolver dudas, solicitar ejemplos, pedir explicaciones, revisar algo que hiciste, o pedir que te explique algo de otra manera, cuando más concreta sea tu pregunta, más precisa la respuesta, para una duda en un ejercicio trata de contarle que hiciste, por ejemplo.
+
+"En el ejercicio 2, traté de aplicar la formula que vi en el curso, pero el resultado no cumple con lo esperado, que está pasando?".
+
+Pedir ejemplos también a la IA, contale cómo preferís aprender, por ejemplo paso a paso, usar ejemplos de league of legends o algo así, esto es adaptar la forma de aprendizaje.
+
+La IA está orientada al curso, no a internet, por lo que si hacés una pregunta fuera de algún módulo del curso, esta no te va a poder responder.
+
+Preguntar todas las veces que necesites.
+
+notificaciones, te mantienen al día con tu información, si ves que tenés notificaciones se recomienda revisarlas antes de seguir con el recorrido.
+
+
+Registro de actividades:
+
+Nos presentamos y decidimos que el curso de acción para afrontar la situación era ver en silencio el video cada uno y esperar a que cada uno lo haya terminado.
+
+Una vez terminada la revisión del video de la lección, decidimos hacer la parte práctica, con el grupo revisamos el contenido, nos pareció que cada uno podría resolverlo por su cuenta pero consultarnos entre nosotros sin problemas en caso de dudas. Nos ayudamos explicando bien la consigna de las actividades, para que cada integrante del grupo tenga en claro la actividad. Al no haber apuro en resolver lo hicimos todos en conjunto.
+
+Después del break, volvimos a ser asignados a la sala 3 y nos pusimos con el primer módulo del curso, vimos el primer video, el de presentación y lo
+
+--------------------------------------------------- Módulo 1 ---------------------------------------------------
+
+Para pensar de forma ordenada usamos los algoritmos, que son una serie de pasos ordenados de forma secuencial, que nos va a servir para resolver un problema o desarrollar una tarea. Como una receta de cocina.
+
+En la vida diaria ejecutamos algoritmos todo el tiempo.
+
+¿Cómo se ve esta serie de pasos en la programación real?
+
+La idea de este módulo es que antes de aprender a programar, desarrollo de software o inteligencia artificial, debemos aprender a pensar de forma ordenada.
+
+¿Por qué son tan importantes los algoritmos?
+Porque cuando un problema parece complicado, un algoritmo nos permite dividirlo en pasos simples.
+
+Ejemplo:
+	- Problema: Conseguir trabajo.
+
+			Puede parecer difícil, pero si lo convertimos en algoritmo....
+	
+	1. Crear un currículum.
+	2. Buscar ofertas laborales.
+	3. Enviar postulaciones.
+	4. Preparar actividades.
+	5. Realizar entrevistas.
+	6. Conseguir empleo.
+
+Ahora el problema parece mucho más manejable.
+
+
+PENSAR COMO UN SOLUCIONADOR DE PROBLEMAS.
+
+Las personas suelen pensar en los resultados.
+
+Por ejemplo:
+
+"Quiero aprobar un exámen".
+Pero los algoritmos nos obligan a pensar en el proceso.
+
+Debemos preguntarnos:
+
+ * ¿Qué tengo que hacer primero?
+ * ¿Qué viene después?
+ * ¿Qué necesito para llegar al resultado?
+ Esto desarrolla una habilidad muy importante:
+
+PENSAMIENTO LÓGICO:
+
+El pensamiento lógico consiste en encontrar el mejor camino para resolver un problema.
+
+Es una habilidad que sirve para.
+
+* Programar.
+* Estudiar.
+* Trabajar.
+* Emprender.
+* Organizar proyectos.
+* Resolver situaciones cotidianas.
+
+
+¿Por qué las computadoras necesitan algoritmos?
+
+Las computadoras son extremadamente rápidas.
+
+Pero tienen un problema:
+
+No piensan
+
+Una computadora sólo hace exactamente lo que se le indica.
+
+No interpreta
+No adivina
+No supone.
+
+Por eso necesita instrucciones muy claras.
+
+Por ejemplo:
+X "Prepará un café"
+
+No sabrá que hacer.
+
+Pero si le indicas:
+
+1. Hervir agua
+2. Colocar café en una taza
+3. Servir agua
+4. Revolver
+
+Ahora si podrá seguir instrucciones.
+
+Qué ocurre cuando faltan pasos.
+
+Veamos este algoritmo:
+
+1. Encender computadora
+2. Abrir navegador
+3. Ver video
+
+Hay un problema que es que faltan pasos.
+
+1. Encender computadora
+2. Abrir navegador
+3. Entrar a YouTube
+4. Buscar video
+5. Hacer clic
+6. Ver video
+
+Un buen algoritmo no deja dudas.
+
+Características de un buen algoritmo:
+
+1. Debe tener un objetivo.
+
+Debe resolver algo, por ejemplo:
+
+"Hacer una compra online".
+
+2. Debe tener pasos claros.
+
+Las instrucciones deben ser específicas.
+
+--Mal ejemplo:
+
+"Hacer algo con la computadora".
+
+--Buen ejemplo:
+
+"Abrir navegador".
+
+3. Debe estar ordenado.
+
+El orden importa.
+
+No podemos cocinar antes de encender el horno.
+
+No podemos iniciar sesión antes de abrir la página.
+
+4. Debe tener un inicio.
+
+Todo algoritmo comienza en algún punto.
+
+5. Debe tener un final.
+
+Debe terminar cuando se logra el objetivo.
+
+
+		--ANALIZANDO UN PROBLEMA PASO A PASO--
+
+Descomposición de Problemas: Principios de Arquitectura Lógica y Pensamiento Computacional
+
+En la ingeniería de software y la automatización de procesos de negocio, el desafío más grande rara vez es la sintaxis de un lenguaje de programación específico. El verdadero reto radica en enfrentarse a un problema complejo, ambiguo o masivo y saber cómo abordarlo sin quedar paralizado ante su magnitud.
+
+La descomposición de problemas (en inglés, Decomposition) es la habilidad de pensamiento computacional que consiste en dividir un problema grande y complejo en un conjunto de subproblemas más pequeños, independientes y manejables. Este principio, heredado de la máxima clásica "Divide y Vencerás" (Divide and Conquer), constituye la base fundamental sobre la que se diseña cualquier sistema informático, desde un script sencillo hasta una arquitectura de microservicios.
+1. Fundamentos del Pensamiento Computacional y la Descomposición
+
+El pensamiento computacional es el proceso mental utilizado para formular problemas y sus soluciones de manera que puedan ser ejecutadas por un sistema de procesamiento de información (ya sea una computadora o un equipo humano). Se compone de cuatro pilares:
+
+    Descomposición: Romper el problema en partes.
+    Reconocimiento de Patrones: Identificar similitudes o tendencias recurrentes.
+    Abstracción: Filtrar lo irrelevante y centrarse en la información crítica.
+    Diseño Algorítmico: Crear la secuencia de pasos finitos para resolver cada parte.
+
+Dentro de este marco, la descomposición es el primer paso obligatorio. Cuando un sistema se analiza como un bloque monolítico e indivisible, la mente humana intenta procesar demasiadas variables simultáneamente. Al aplicar descomposición, se reduce la carga cognitiva, permitiendo aislar variables y resolver cada componente de forma focalizada.
+2. El Ciclo Técnico de Descomposición Paso a Paso
+
+Para descomponer un problema de manera rigurosa y sistemática, se sigue un ciclo técnico compuesto por cuatro fases:
+Código
+Copiar
+
+[ Problema Complejo General ]
+             |
+             v
+ 1. Identificación del Dominio Macro (Top-Down)
+             |
+             v
+ 2. Fragmentación en Subproblemas Autónomos
+             |
+             v
+ 3. Análisis de Dependencias e Interfaces (Entrada/Salida)
+             |
+             v
+ 4. Aislamiento y Resolución Individual
+
+Fase 1: Identificación del Dominio Macro (Enfoque Top-Down)
+
+Se establece la meta global del sistema sin entrar en detalles de implementación. Se responde a la pregunta: ¿Qué debe lograr el sistema en su totalidad?
+Fase 2: Fragmentación en Subproblemas Autónomos
+
+Se aplica un desglose descendente (Top-Down Analysis) dividiendo la meta macro en unidades operativas de menor jerarquía. Un subproblema bien definido cumple con tres características:
+
+    Autonomía: Tiene una responsabilidad única y acotada.
+    Comprensibilidad: Puede ser entendido y explicado en pocas oraciones.
+    Resolubilidad: Posee una solución técnica concreta y testeable.
+
+Fase 3: Análisis de Dependencias e Interfaces
+
+Ningún subproblema existe de forma totalmente aislada. En esta fase se mapean los flujos de datos y el orden de ejecución:
+
+    Dependencia Secuencial: El Subproblema B necesita como entrada el resultado producido por el Subproblema A (ejemplo: no se puede aplicar un descuento si antes no se calculó el subtotal).
+    Dependencia de Datos (Interfaces): Qué información exacta debe pasar de un subproblema a otro (entradas y salidas).
+
+Fase 4: Aislamiento y Encapsulamiento
+
+Cada subproblema se trata como una caja negra (Black Box): se define exactamente qué datos ingresan (Inputs) y qué datos deben salir (Outputs), ignorando temporalmente cómo están resueltos los demás subproblemas.
+3. Patrones de Descomposición en Ingeniería de Software
+
+Existen distintos criterios para descomponer una problemática según la perspectiva desde la que se analice. En el desarrollo de software se utilizan tres patrones principales:
+A. Descomposición Funcional (Orientada a Procesos)
+
+Divide el sistema según las acciones o tareas que deben ejecutarse secuencialmente para cumplir un objetivo. Es la forma más natural de diseñar algoritmos.
+
+    Nivel Macro: Gestión de Reservas.
+    Subproblema 1: Recepción y validación de datos del cliente.
+    Subproblema 2: Verificación de disponibilidad de agenda.
+    Subproblema 3: Cálculo de tarifa con impuestos y descuentos.
+    Subproblema 4: Registro de persistencia en almacenamiento.
+    Subproblema 5: Emisión de confirmación o notificación.
+
+B. Descomposición por Dominio o Entidades (Orientada a Objetos/Datos)
+
+Divide el problema según los sujetos u objetos del mundo real que intervienen en el sistema, analizando sus atributos y comportamientos.
+
+    Entidad Cliente: Datos personales, historial de compras, estado VIP.
+    Entidad Servicio: Nombre, duración, precio base, requisitos.
+    Entidad Reserva: Identificador, fecha, hora, estado, monto abonado.
+    Entidad Notificación: Destinatario, canal (Email/SMS), plantilla, estado de envío.
+
+C. Descomposición Temporal o por Estados
+
+Divide el proceso según las fases en el tiempo o los estados por los que transita un objeto a lo largo del ciclo de vida.
+
+    Estado 1: Solicitado: Captura de intención del usuario.
+    Estado 2: Pendiente de Pago: Bloqueo temporal de cupo en espera de confirmación financiera.
+    Estado 3: Confirmado: Cupo asignado definitivamente y notificación enviada.
+    Estado 4: Ejecutado / Cancelado: Cierre del ciclo de atención o liberación de agenda.
+
+4. Diagramación Estructurada: El Modelo Entrada-Proceso-Salida (IPO)
+
+Una herramienta técnica fundamental para documentar la descomposición de subproblemas es la Matriz IPO (Input-Process-Output). Para cada subproblema identificado, se completan sus tres dimensiones operativas:
+Subproblema / Módulo	Entradas (Inputs)	Proceso Lógico (Processing)	Salidas (Outputs)
+Mód. 1: Validación de Cliente	nombre, email, telefono	Verificar que los campos no estén vacíos y que el formato de email contenga @ y ..	esValido (Boolean), mensajeError (String)
+Mód. 2: Cálculo de Tarifa	precioBase, codigoCupon, esVIP	Evaluar si aplica el 20% de descuento por cupón o el 15% por cliente VIP y calcular el precio final.	subtotal, montoDescuento, totalPagar
+Mód. 3: Verificación de Cupo	fechaDeseada, horaDeseada	Consultar la agenda para determinar si existen turnos libres en ese rango horario.	disponible (Boolean), turnosAlternativos (Array)
+5. Principios de Calidad en la Descomposición: Cohesión y Acoplamiento
+
+En la arquitectura de software, la efectividad de una descomposición se mide mediante dos métricas clave de diseño:
+Alta Cohesión (High Cohesion)
+
+La cohesión mide el grado de relación y enfoque entre las tareas dentro de un mismo subproblema.
+
+    Alta Cohesión (Deseable): Un subproblema realiza una única tarea bien definida (ejemplo: un módulo que solo calcula impuestos).
+    Baja Cohesión (Indeseable): Un subproblema intenta hacer tareas disímiles sin relación directa (ejemplo: un módulo que calcula impuestos, envía un email y valida la tarjeta de crédito al mismo tiempo).
+
+Bajo Acoplamiento (Low Coupling)
+
+El acoplamiento mide el nivel de interdependencia entre distintos subproblemas.
+
+    Bajo Acoplamiento (Deseable): Los subproblemas se comunican a través de interfaces simples y claras. Si se modifica la lógica interna de uno, los demás no se ven afectados ni se rompen.
+    Alto Acoplamiento (Indeseable): Un subproblema depende íntimamente de los detalles internos de otro. Un cambio en una línea de código provoca un efecto dominó que rompe múltiples partes del sistema.
+
+6. Criterios de Granularidad: ¿Cuándo Detener la Descomposición?
+
+Uno de los mayores dilemas técnicos es determinar el nivel correcto de profundidad (Granularidad). Existen dos errores opuestos:
+
+    Infradescomposición (Granularidad Gruesa): Los subproblemas siguen siendo demasiado grandes y ambiguos, manteniendo una alta carga de complejidad.
+    Sobre-descomposición (Granularidad Fina): El problema se fragmenta en pasos tan insignificantes que la sobrecarga de gestionar cientos de minitareas supera el beneficio de la simplificación.
+
+La Regla de la Unidad Atómica
+
+Un subproblema ha alcanzado su nivel de granularidad óptimo cuando cumple con la Regla de la Unidad Atómica:
+
+    Puede traducirse a un bloque de pseudocódigo o a una función específica sin ambigüedades.
+    Posee un único propósito (Single Responsibility Principle).
+    Es posible testear y verificar su correcto funcionamiento con datos de entrada y salida conocidos.
+
+
+-------------------------------------------------------------------------------------------------------------
+
+Trabajo integrador: especificación técnica y lógica de tu propia Plataforma Web de Gestión de Turnos y Reservas.
+
+1. Definición del Producto y Modelo de Negocio:
+
+A. Ficha del Emprendimiento:
+
+* Nombre de la plataforma / marca: ().
+
+* Sector / Rubro: 
+
+* Propuesta de valor:
+
+B. Cliente ideal (User Persona).
+
+* Edad aproximada y hábitos: (habito tipo: Que busca reservar fuera del horario comercial desde su dispositivo móvil.)
+
+* Necesidad principal: (Ejemplo: Confirmación inmediata de disponibilidad sin esperar respuesta telefónica)
+
+C. Catálogo Inicial de Servicios.
+
+Servicio 1: Nombre del servicio | Duración estimada (en minutos) | Precio base ($).
+Servicio 2: Nombre del servicio | Duración estimada (en minutos) | Precio base ($).
+
+
+
