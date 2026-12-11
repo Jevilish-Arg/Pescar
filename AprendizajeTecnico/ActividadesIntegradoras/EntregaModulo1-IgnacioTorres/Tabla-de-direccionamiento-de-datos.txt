@@ -1,0 +1,23 @@
+nombreCliente = Texto(String) | "Ruben Chepas" |
+
+telefonoCliente = Texto(String) | "+54 11 4234-5576" |
+
+servicioSeleccionado = Texto(String) | "Festejo de cumpleaños" |
+
+cantidadSalas = Número(Number) | 3 |
+
+cantidadPersonas = Número(Number) | 4 |
+
+precioBase = Número(Number) | 75000 |
+
+duracionMinutos = Número(Number) | 150 |
+
+fechaTurno = Texto / Fecha(date) | "2026-11-22" |
+
+horaTurno = Texto / Hora | "16:00" |
+
+codigoDescuento = Texto(String) | "CODESCAP67" |
+
+esClienteVIP = Booleano (Boolean) | true |
+
+turnoConfirmaco = Booleano(Boolean) | true |
