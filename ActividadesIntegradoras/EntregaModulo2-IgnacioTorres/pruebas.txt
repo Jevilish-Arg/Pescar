@@ -1,0 +1,109 @@
+- Escenario A (Cupo disponible, cliente estándar, Servicio Festejo de cumpleaños, 5 personas)
+
+BIENVENIDO A SCARYMONSTERS
+=== PLATAFORMA DE RESERVA DE TURNOS ===
+Ingrese su nombre y apellido:
+Nombre y apellido ingresados: Juan Pérez
+Ingrese el servicio deseado:
+Servicio ingresado: Festejo de cumpleaños
+Ingrese la fecha deseada (YYYY-MM-DD):
+Fecha ingresada: 2027-2-14
+Ingrese la hora deseada (HH:MM):
+Hora ingresada: 14:00
+Ingrese código de cupón (o presione Enter para omitir):
+Código de cupón ingresado: 
+Ingrese la cantidad de personas que participarán (entre 1 y 10):
+Cantidad de personas ingresadas: 5
+Verificando disponibilidad... ¡Cupo disponible!
+Finalizando sin descuento
+==========================================
+¡RESERVA CONFIRMADA CON ÉXITO!
+Cliente: Juan Pérez
+Servicio: Festejo de cumpleaños
+Salas Reservadas: 
+Fecha y Hora: 2027-2-14  a las  14:00  hs.
+Monto Final a Pagar: $ 75000
+==========================================
+
+    * Escenario A.2 (Cupo disponible, cliente VIP, Servicio Festejo de cumpleaños, 10 personas)
+
+            BIENVENIDO A SCARYMONSTERS
+        === PLATAFORMA DE RESERVA DE TURNOS ===
+        Ingrese su nombre y apellido:
+        Nombre y apellido ingresados: Juan Pérez
+        Ingrese el servicio deseado:
+        Servicio ingresado: Festejo de cumpleaños
+        Ingrese la fecha deseada (YYYY-MM-DD):
+        Fecha ingresada: 2027-2-14
+        Ingrese la hora deseada (HH:MM):
+        Hora ingresada: 14:00
+        Ingrese código de cupón (o presione Enter para omitir):
+        Código de cupón ingresado: 
+        Ingrese la cantidad de personas que participarán (entre 1 y 10):
+        Cantidad de personas ingresadas: 10
+        Verificando disponibilidad... ¡Cupo disponible!
+        ¡Se ha aplicado un 20% de descuento a tu reserva!
+        ==========================================
+        ¡RESERVA CONFIRMADA CON ÉXITO!
+        Cliente: Juan Pérez
+        Servicio: Festejo de cumpleaños
+        Salas Reservadas: 
+        Fecha y Hora: 2027-2-14  a las  14:00  hs.
+        Monto Final a Pagar: $ 40000
+        ==========================================
+
+- Escenario B (Cupo disponible, cliente estándar, Servicio Casual, 7 personas)
+
+BIENVENIDO A SCARYMONSTERS
+=== PLATAFORMA DE RESERVA DE TURNOS ===
+Ingrese su nombre y apellido:
+Nombre y apellido ingresados: Juan Pérez
+Ingrese el servicio deseado:
+Servicio ingresado: reserva casual
+Ingrese la fecha deseada (YYYY-MM-DD):
+Fecha ingresada: 2027-2-14
+Ingrese la hora deseada (HH:MM):
+Hora ingresada: 14:00
+Ingrese código de cupón (o presione Enter para omitir):
+Código de cupón ingresado: 
+Ingrese la cantidad de personas que participarán (entre 1 y 10):
+Cantidad de personas ingresadas: 7
+Verificando disponibilidad... ¡Cupo disponible!
+Ingrese la cantidad de salas que quiere reservar (1 a 3)
+Cantidad de salas ingresadas: 2
+Salas seleccionadas:
+Sala 1: Jaque Mate
+Sala 2: El grial
+Finalizando sin descuento
+==========================================
+¡RESERVA CONFIRMADA CON ÉXITO!
+Cliente: Juan Pérez
+Servicio: reserva casual
+Salas Reservadas: 
+*  Jaque Mate
+*  El grial
+Fecha y Hora: 2027-2-14  a las  14:00  hs.
+Monto Final a Pagar: $ 39000
+==========================================
+
+
+- Escenario C (Cupo no disponible, cliente estándar, Servicio casual, 3)
+
+BIENVENIDO A SCARYMONSTERS
+=== PLATAFORMA DE RESERVA DE TURNOS ===
+Ingrese su nombre y apellido:
+Nombre y apellido ingresados: Juan Pérez
+Ingrese el servicio deseado:
+Servicio ingresado: reserva casual
+Ingrese la fecha deseada (YYYY-MM-DD):
+Fecha ingresada: 2027-2-14
+Ingrese la hora deseada (HH:MM):
+Hora ingresada: 14:00
+Ingrese código de cupón (o presione Enter para omitir):
+Código de cupón ingresado: 
+Ingrese la cantidad de personas que participarán (entre 1 y 10):
+Cantidad de personas ingresadas: 3
+==========================================
+LO SENTIMOS: No hay disponibilidad para la fecha  2027-2-14  a las  14:00  hs.
+Por favor, intente seleccionar otro horario.
+==========================================
