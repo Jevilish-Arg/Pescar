@@ -35,7 +35,7 @@ Algoritmo GestionReservaTurno
         Escribir "Verificando disponibilidad... ¡Cupo disponible!"
 
         Si (servicioSeleccionado == "Festejo de cumpleaños") Entonces
-            precioBase <- 100000 - precioBase - precioBase * 0.05 * cantidadPersonas
+            precioBase <- 100000 - 100000 * 0.05 * cantidadPersonas
             duracionMinutos <- 150
         Sino
             Escribir "Ingrese la cantidad de salas que quiere reservar (1 a 3)"
