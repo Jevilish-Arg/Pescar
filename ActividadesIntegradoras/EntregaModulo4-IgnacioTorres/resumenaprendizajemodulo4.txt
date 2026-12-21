@@ -1,0 +1,17 @@
+Lo importante a aprender de este módulo es el proceso del uso de la IA para la refactorización del código y la creación de nuevo código.
+
+Cosas a prestarle atención:
+
+	- Revisar la respuesta de la IA con criterio y con cuidado para evitar las alucinaciones.
+	- No usar datos reales al programar, refactorizar o testear con la IA.  
+
+Cosas a integrar:
+
+	- Refactorización del código para mantener las costumbres de Clean code y optimizar el código, una vez hayamos comprobado 	que funciona correctamente.
+	
+	- Uso de mock data para realizar las pruebas necesarias del código, y hacer uso de edge cases para probar los límites del 	código y realizar las mejoras acordes.
+	
+	- Debugear usando la IA, no pasándole todo el código, sino que encontrar el error usando la terminal para luego pasarle a la 	inteligencia artificial el bloque de código con el error, siempre explicando el contexto.
+
+	- Usar los prompts dados en el curso.
+
